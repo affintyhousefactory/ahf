@@ -86,55 +86,36 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 18px;
-      margin-bottom: 24px;
+      gap: 28px;
+      margin-bottom: 28px;
       color: var(--cream);
     }
 
     .wordmark {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 16px;
       text-decoration: none;
       color: var(--cream);
     }
 
-    .mark {
-      width: 42px;
-      height: 42px;
-      border: 1px solid rgba(247, 242, 232, 0.72);
-      display: grid;
-      place-items: center;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: -0.1em;
-      color: var(--cream);
-      background: rgba(255,255,255,0.045);
-    }
-
-    .wordmark-text {
-      display: grid;
-      gap: 2px;
-      text-transform: uppercase;
-      letter-spacing: 0.46em;
-      font-size: 0.86rem;
-      font-weight: 500;
-    }
-
-    .wordmark-text small {
-      letter-spacing: 0.20em;
-      color: var(--muted);
-      font-size: 0.66rem;
+    .brand-logo {
+      display: block;
+      width: min(380px, 46vw);
+      height: auto;
+      max-height: 118px;
+      object-fit: contain;
+      filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.42));
     }
 
     .top-contact {
       display: flex;
-      gap: 12px;
+      gap: 14px;
       align-items: center;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       justify-content: flex-end;
-      font-size: 0.92rem;
+      font-size: 0.96rem;
+      white-space: nowrap;
+      padding-top: 2px;
     }
 
     .top-contact a {
@@ -422,12 +403,13 @@
       }
 
       .topbar {
-        align-items: flex-start;
-        flex-direction: column;
+        align-items: center;
+        flex-direction: row;
       }
 
       .top-contact {
-        justify-content: flex-start;
+        justify-content: flex-end;
+        font-size: 0.88rem;
       }
 
       .layout {
@@ -444,9 +426,21 @@
     }
 
     @media (max-width: 560px) {
-      .wordmark-text {
-        letter-spacing: 0.28em;
-        font-size: 0.76rem;
+      .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .top-contact {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        white-space: normal;
+      }
+
+      .brand-logo {
+        width: min(300px, 82vw);
+        max-height: 96px;
       }
 
       .metrics {
@@ -464,17 +458,17 @@
   <main class="page" aria-label="Page de maintenance Affinity House Factory">
     <header class="topbar">
       <a class="wordmark" href="https://www.affinityhousefactory.com" aria-label="Affinity House Factory">
-        <span class="mark" aria-hidden="true">A</span>
-        <span class="wordmark-text">
-          Affinity
-          <small>House Factory</small>
-        </span>
+        <img
+          class="brand-logo"
+          src="https://raw.githubusercontent.com/affintyhousefactory/ahf/main/Original.png"
+          alt="Affinity House Factory"
+        />
       </a>
 
       <nav class="top-contact" aria-label="Contact">
         <a href="tel:+33682871949">06 82 87 19 49</a>
         <span aria-hidden="true">·</span>
-        <a href="mailto:marketing@affinityhousefactory.com">marketing@affinityhousefactory.com</a>
+        <a href="mailto:marketing@affintyhousefactory.com">marketing@affintyhousefactory.com</a>
       </nav>
     </header>
 
@@ -500,7 +494,7 @@
           </p>
 
           <div class="actions" aria-label="Actions rapides">
-            <a class="button primary" href="mailto:marketing@affinityhousefactory.com">Démarrer mon projet</a>
+            <a class="button primary" href="mailto:marketing@affintyhousefactory.com">Démarrer mon projet</a>
             <a class="button secondary" href="tel:+33682871949">Nous appeler</a>
           </div>
         </div>
@@ -541,7 +535,7 @@
         <div class="contact-card">
           <p>Contact direct</p>
           <a href="tel:+33682871949">06 82 87 19 49</a>
-          <a href="mailto:marketing@affinityhousefactory.com">marketing@affinityhousefactory.com</a>
+          <a href="mailto:marketing@affintyhousefactory.com">marketing@affintyhousefactory.com</a>
         </div>
       </aside>
     </section>
